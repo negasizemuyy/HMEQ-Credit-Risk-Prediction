@@ -48,12 +48,4 @@ new records entered through a web form.
 - Classifier: Logistic Regression.
 - The full preprocessing + classifier pipeline is saved with joblib.
 
-## Important limitations
 
-HMEQ is historical US home-equity loan data. This project is for learning
-and demonstration. Its estimates are not validated for Rwandan customers
-or real bank lending decisions. Production use would require suitable local
-data, temporal and external validation, calibration, fairness assessment,
-security, privacy controls, monitoring, and an approved decision policy.
-
-Only load joblib files that you created or otherwise trust.
